@@ -5,11 +5,11 @@ A bike computer built on the ESP32. It reads speed and cadence sensors over Blue
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     S[Speed sensor] -- BLE --> E[ESP32]
     C[Cadence sensor] -- BLE --> E
     G[GPS module] -- UART --> E
-    R[GPX route on SD card] -- SPI --> E
+    R[SD card route] -- SPI --> E
     E -- I2C --> D[OLED display]
     E -- USB --> M[Serial monitor]
 ```
